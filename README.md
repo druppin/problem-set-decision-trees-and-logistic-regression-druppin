@@ -1,6 +1,7 @@
 # Problem Set: Decision Trees and Logistic Regression
 
-You may complete the following entirely in a Jupyter notebook. Ensure that the notebook has your name on it. Save the notebook as a PDF and submit the PDF through Canvas.
+You may complete the following entirely in a Jupyter notebook. Ensure that the notebook has your name on it. Save the notebook as a PDF and submit the PDF through Canvas.  
+Problems 3 and 4 will be done in class
 
 ## Problem 1: Logistic Regression Decision Boundaries
 
